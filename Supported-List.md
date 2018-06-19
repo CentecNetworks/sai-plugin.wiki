@@ -33,7 +33,8 @@
 | L2mcgroup      |     Y       |                |                |
 | Mcastfdb       |     Y       |                |                |
 | Rpfgroup       |     Y       |                |                |
-| Segmentroute   |     N       |                |  ipv6 based SR |
+| Mpls           |     Y       |                |include mpls SR |
+| Segmentroute   |     N       |                | ipv6 based SR  |
 | TAM            |     Planed  |                |                |
 | uBurst         |     Planed  |                |                |
 | Dtel           |     Planed  |                |                |
