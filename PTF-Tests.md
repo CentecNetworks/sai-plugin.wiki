@@ -1,4 +1,4 @@
-
+The SAI plugin from CentecNetworks use PTF framework to do testing. We have more than 300 cases, include more than 250 cases from CentecNetwors, and 56 cases from official SAI project. If you need these cases, please contact CentecNetwors.
 |Module| Case|Source|Toatl|
 |:--|:--|:--|:--|
 |ACL|saiacl.IPAclTest|SAI|6|
