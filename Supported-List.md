@@ -36,6 +36,7 @@
 | Mpls           |     Y       | include mpls SR|
 | Warmboot       |     Y       |                |
 | Segmentroute   |     N       |  ipv6 based SR |
+| BFD            |     Planed  |                |
 | TAM            |     Planed  |                |
 | uBurst         |     Planed  |                |
 | Dtel           |     Planed  |                |
