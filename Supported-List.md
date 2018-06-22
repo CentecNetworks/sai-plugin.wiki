@@ -34,6 +34,7 @@
 | Mcastfdb       |     Y       |                |
 | Rpfgroup       |     Y       |                |
 | Mpls           |     Y       | include mpls SR|
+| Warmboot       |     Y       |                |
 | Segmentroute   |     N       |  ipv6 based SR |
 | TAM            |     Planed  |                |
 | uBurst         |     Planed  |                |
