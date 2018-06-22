@@ -1,40 +1,307 @@
-| SAI Module     |NUM OF PTF Tests|Remarks         |
-|----------------|----------------|----------------|
-| ACL            |                |                |
-| Buffer         |                |                |
-| Fdb            |                |                |
-| Hash           |                |                |
-| HostIntf       |                |                |
-| Lag            |                |                |
-| Mirror         |                |                |
-| Multicast      |                |                |
-| Neighbor       |                |                |
-| Nexthop        |                |                |
-| Nexthopgroup   |                |                |
-| Policer        |                |                |
-| Port           |                |                |
-| QoSmaps        |                |                |
-| Queue          |                |                |
-| Route          |                |                |
-| Router         |                |                |
-| RouterIntf     |                |                |
-| Samplepacket   |                |                |
-| Scheduler      |                |                |
-| Schedulergroup |                |                |
-| STP            |                |                |
-| Switch         |                |                |
-| Tunnel         |                |                |
-| UDF            |                |                |
-| Vlan           |                |                |
-| WRED           |                |                |
-| Ipmc           |                |                |
-| Ipmcgroup      |                |                |
-| L2mc           |                |                |
-| L2mcgroup      |                |                |
-| Mcastfdb       |                |                |
-| Rpfgroup       |                |                |
-| Mpls           |                |                |
-| Segmentroute   |                |                |
-| TAM            |                |                |
-| uBurst         |                |                |
-| Dtel           |                |                |
+Module	 Case	Function	Source	Toatl
+ACL	saiacl.IPAclTest	IPAclTest	SAI	6
+	saiacl.MACSrcAclTest	MACSrcAclTest		
+	saiacl.L3AclTest	L3AclTest		
+	saiacl.SeqAclTableGroupTest	SeqAclTableGroupTest		
+	saiacl.MultBindAclTableGroupTest	MultBindAclTableGroupTest		
+	saiacl.BindAclTableInGroupTest	BindAclTableInGroupTest		
+	ctc_saiacl.CreateAclTableGroup	create acl table group	Centec	17
+	ctc_saiacl.RemoveAclTableGroup	remove acl table group		
+	ctc_saiacl.GetAclTableGroup	get acl table group attribute test		
+	ctc_saiacl.CreateAclTable	create acl table		
+	ctc_saiacl.RemoveAclTable	remove acl table		
+	ctc_saiacl.GetAclTable	GetAclTable		
+	ctc_saiacl.CreateAndRemoveAclTableGroupMember	CreateAndRemoveAclTableGroupMember		
+	ctc_saiacl.GetAclTableGroupMember	GetAclTableGroupMember		
+	ctc_saiacl.CreateAndRemoveAclEntry	CreateAndRemoveAclEntry		
+	ctc_saiacl.GetAclEntry	GetAclEntry		
+	ctc_saiacl.SclV4EntryBindPointPortTest	SclV4EntryBindPointPortTest		
+	ctc_saiacl.SclV6EntryBindPointPortTest	SclV6EntryBindPointPortTest		
+	ctc_saiacl.SclV4EntryBindPointLagTest	SclV4EntryBindPointLagTest		
+	ctc_saiacl.SclV4EntryUpdatePacketActionTest	SclV4EntryUpdatePacketActionTest		
+	ctc_saiacl.SclV4EntryDoNotLearnActionTest	SclV4EntryDoNotLearnActionTest		
+	ctc_saiacl.AclV4EntryBindPointVlanTest	AclV4EntryBindPointVlanTest		
+	ctc_saiacl.AclV4EntryBindPointSwitchTest	AclV4EntryBindPointSwitchTest		
+BRIDGE	ctc_sai_bridge.BridgeCreate1DBridgeTest	BridgeCreate1DBridgeTest	Centec	14
+	ctc_sai_bridge.BridgeRemove1DBridgeTest	BridgeRemove1DBridgeTest		
+	ctc_sai_bridge.BridgeGet1DBridgeTypeTest	BridgeGet1DBridgeTypeTest		
+	ctc_sai_bridge.BridgeGet1QBridgeTypeTest	BridgeGet1QBridgeTypeTest		
+	ctc_sai_bridge.BridgeMaxLearnAddressBridgeTest	BridgeMaxLearnAddressBridgeTest		
+	ctc_sai_bridge.BridgeLearnDisableBridgeTest	BridgeLearnDisableBridgeTest		
+	ctc_sai_bridge.BridgeUnknownUnicastFloodBridgeTest	BridgeUnknownUnicastFloodBridgeTest		
+	ctc_sai_bridge.BridgeUnknownMcastFloodBridgeTest	BridgeUnknownMcastFloodBridgeTest		
+	ctc_sai_bridge.BridgeBcastFloodBridgeTest	BridgeBcastFloodBridgeTest		
+	ctc_sai_bridge.BridgeSubPortNumTest	BridgeSubPortNumTest		
+	ctc_sai_bridge.BridgeSubPortFloodTest	BridgeSubPortFloodTest		
+	ctc_sai_bridge.BridgeGetBridgePortTypeTest	BridgeGetBridgePortTypeTest		
+	ctc_sai_bridge.BridgeGetBridgePortPortIdTest	BridgeGetBridgePortPortIdTest		
+	ctc_sai_bridge.BridgeGetBridgePortVlanIdTest	BridgeGetBridgePortVlanIdTest		
+L2	sail2.L2TrunkToTrunkVlanTest	L2AccessToAccessVlanTest	SAI	11
+	sail2.L2AccessToTrunkVlanTest	L2TrunkToTrunkVlanTest		
+	sail2.L2TrunkToAccessVlanTest	L2AccessToTrunkVlanTest		
+	sail2.L2FloodTest	L2TrunkToAccessVlanTest		
+	sail2.L2LagTest	L2FloodTest		
+	sail2.L2VlanBcastUcastTest	L2LagTest		
+	sail2.L2FdbAgingTest	L2VlanBcastUcastTest		
+	sail2.L2ARPRequestReplyFDBLearningTest	L2FdbAgingTest		
+	sail2.L2BridgeSubPortFloodTest	L2ARPRequestReplyFDBLearningTest		
+	sail2.L2BridgeSubPortFDBTest	L2BridgeSubPortFloodTest		
+	ctc_sail2.L2AccessTohybridVlanTest	L2AccessTohybridVlanTest	Centec	12
+	ctc_sail2.L2TrunkTohybridVlanTest	L2TrunkTohybridVlanTest		
+	ctc_sail2.L2FlushStatic	L2FlushStatic		
+	ctc_sail2.L2FlushDynamic	L2FlushDynamic		
+	ctc_sail2.L2FdbGetSetEntryTypeDynamicToStatic	L2FdbGetSetEntryTypeDynamicToStatic		
+	ctc_sail2.L2FdbGetSetEntryActionTransitToTrap	L2FdbGetSetEntryActionTransitToTrap		
+	ctc_sail2.L2FdbGetSetEntryActionTransitToLog	L2FdbGetSetEntryActionTransitToLog		
+	ctc_sail2.L2FdbGetSetEntryActionTransitToDeny	L2FdbGetSetEntryActionTransitToDeny		
+	ctc_sail2.L2FdbGetSetEntryActionLogToDeny	L2FdbGetSetEntryActionLogToDeny		
+	ctc_sail2.L2FdbGetSetEntryPort	L2FdbGetSetEntryPort		
+	ctc_sail2.L2VlanGetSetMaxLearnedAddress	L2VlanGetSetMaxLearnedAddress		
+	ctc_sail2.L2LagSetGetDropTagAttrTest	L2LagSetGetDropTagAttrTest		
+	sail3.L3IPv4HostTest	L3IPv4HostTest	SAI	20
+	sail3.L3IPv4LpmTest	L3IPv4LpmTest		
+	sail3.L3IPv6HostTest	L3IPv6HostTest		
+	sail3.L3IPv6PrefixTest	L3IPv6PrefixTest		
+	sail3.L3IPv6LpmTest	L3IPv6LpmTest		
+	sail3.L3IPv4EcmpHostTest	L3IPv4EcmpHostTest		
+	sail3.L3IPv6EcmpHostTest	L3IPv6EcmpHostTest		
+	sail3.L3IPv4EcmpLpmTest	L3IPv4EcmpLpmTest		
+	sail3.L3IPv6EcmpLpmTest	L3IPv6EcmpLpmTest		
+	sail3.L3IPv4LagTest	L3IPv4LagTest		
+	sail3.L3IPv6LagTest	L3IPv6LagTest		
+	sail3.L3EcmpLagTest	L3EcmpLagTest		
+	sail3.L3EcmpLagTestMini	L3EcmpLagTestMini		
+	sail3.L3VIIPv4HostTest	L3VIIPv4HostTest		
+	sail3.L3IPv4MacRewriteTest	L3IPv4MacRewriteTest		
+	sail3.L3VlanNeighborMacUpdateTest	L3VlanNeighborMacUpdateTest		
+	sail3.L3MultipleLagTest	L3MultipleLagTest		
+	sail3.L3MultipleEcmpLagTest	L3MultipleEcmpLagTest		
+	sail3.L3BridgeAndSubPortRifTest	L3BridgeAndSubPortRifTest		
+	sail3.L3SubPortAndVLANRifTest	L3SubPortAndVLANRifTest		
+	ctc_sail3.L3VirtualRouterCreateTest	L3VirtualRouterCreateTest	Centec	48
+	ctc_sail3.L3VirtualRouterRemoveTest	L3VirtualRouterRemoveTest		
+	ctc_sail3.L3VirtualRouterSetTest	L3VirtualRouterSetTest		
+	ctc_sail3.L3RouterInterfaceCreateTest	L3RouterInterfaceCreateTest		
+	ctc_sail3.L3RouterInterfaceRemoveTest	L3RouterInterfaceRemoveTest		
+	ctc_sail3.L3RouterInterfaceDefaultTest	L3RouterInterfaceDefaultTest		
+	ctc_sail3.L3RouterInterfaceSetTest	L3RouterInterfaceSetTest		
+	ctc_sail3.L3RouterInterfaceRouteMacTest	L3RouterInterfaceRouteMacTest		
+	ctc_sail3.L3RouterInterfaceMTUTest	L3RouterInterfaceMTUTest		
+	ctc_sail3.L3RouterInterfaceBridgePortRifTest	L3RouterInterfaceBridgePortRifTest		
+	ctc_sail3.L3NeighborIPv4CreateTest	L3NeighborIPv4CreateTest		
+	ctc_sail3.L3NeighborIPv4RemoveTest	L3NeighborIPv4RemoveTest		
+	ctc_sail3.L3NeighborIPv6CreateTest	L3NeighborIPv6CreateTest		
+	ctc_sail3.L3NeighborIPv6RemoveTest	L3NeighborIPv6RemoveTest		
+	ctc_sail3.L3NeighborRemoveALLTest	L3NeighborRemoveALLTest		
+	ctc_sail3.L3NeighborDefaultTest	L3NeighborDefaultTest		
+	ctc_sail3.L3NeighborSetTest	L3NeighborSetTest		
+	ctc_sail3.L3NeighborDestMacTest	L3NeighborDestMacTest		
+	ctc_sail3.L3NeighborNoHostRouteTest	L3NeighborNoHostRouteTest		
+	ctc_sail3.L3NeighborActionTest	L3NeighborActionTest		
+	ctc_sail3.L3NeighborUpdateByFDBTest	L3NeighborUpdateByFDBTest		
+	ctc_sail3.L3NextHopCreateTest	L3NextHopCreateTest		
+	ctc_sail3.L3NextHopRemoveTest	L3NextHopRemoveTest		
+	ctc_sail3.L3NeighborNextHopShareTest	L3NeighborNextHopShareTest		
+	ctc_sail3.L3NextHopGroupCreateTest	L3NextHopGroupCreateTest		
+	ctc_sail3.L3NextHopGroupRemoveTest	L3NextHopGroupRemoveTest		
+	ctc_sail3.L3NextHopGroupMemberCreateTest	L3NextHopGroupMemberCreateTest		
+	ctc_sail3.L3NextHopGroupMemberRemoveTest	L3NextHopGroupMemberRemoveTest		
+	ctc_sail3.L3NextHopGroupEcmpGetTest	L3NextHopGroupEcmpGetTest		
+	ctc_sail3.L3NextHopGroupProtctionGetTest	L3NextHopGroupProtctionGetTest		
+	ctc_sail3.L3NextHopGroupProtctionSwitchOverTest	L3NextHopGroupProtctionSwitchOverTest		
+	ctc_sail3.L3RouteIPv4CreateTest	L3RouteIPv4CreateTest		
+	ctc_sail3.L3RouteIPv4RemoveTest	L3RouteIPv4RemoveTest		
+	ctc_sail3.L3RouteIPv4SetTest	L3RouteIPv4SetTest		
+	ctc_sail3.L3RouteIPv4SetNextHopTest	L3RouteIPv4SetNextHopTest		
+	ctc_sail3.L3RouteIPv4ActionTest	L3RouteIPv4ActionTest		
+	ctc_sail3.L3RouteIPv6CreateTest	L3RouteIPv6CreateTest		
+	ctc_sail3.L3RouteIPv6RemoveTest	L3RouteIPv6RemoveTest		
+	ctc_sail3.L3RouteIPv6SetTest	L3RouteIPv6SetTest		
+	ctc_sail3.L3RouteIPv6SetNextHopTest	L3RouteIPv6SetNextHopTest		
+	ctc_sail3.L3RouteIPv6ActionTest	L3RouteIPv6ActionTest		
+	ctc_sail3.L3StressVirtualRouterTest	L3StressVirtualRouterTest		
+	ctc_sail3.L3StressRouterInterfaceTest	L3StressRouterInterfaceTest		
+	ctc_sail3.L3StressNeighborIPv4Test	L3StressNeighborIPv4Test		
+	ctc_sail3.L3StressNeighborIPv6Test	L3StressNeighborIPv6Test		
+	ctc_sail3.L3StressNexthopTest	L3StressNexthopTest		
+	ctc_sail3.L3StressRouteIPv4Test	L3StressRouteIPv4Test		
+	ctc_sail3.L3StressRouteIPv6Test	L3StressRouteIPv6Test		
+MCAST	ctc_saimcast.McastIPMCIPv4XGTest	McastIPMCIPv4XGTest	Centec	29
+	ctc_saimcast.McastIPMCIPv4SGTest	McastIPMCIPv4SGTest		
+	ctc_saimcast.McastIPMCIPv4SGAggTest	McastIPMCIPv4SGAggTest		
+	ctc_saimcast.McastIPMCIPv4SGL2MCXGVlanINF0Test	McastIPMCIPv4SGL2MCXGVlanINF0Test		
+	ctc_saimcast.McastIPMCIPv4SGL2MCSGVlanINF1Test	McastIPMCIPv4SGL2MCSGVlanINF1Test		
+	ctc_saimcast.McastIPMCIPv4SGL2MCXGVlanINF2Test	McastIPMCIPv4SGL2MCXGVlanINF2Test		
+	ctc_saimcast.McastIPMCIPv4SGFDBVlanINF3Test	McastIPMCIPv4SGFDBVlanINF3Test		
+	ctc_saimcast.McastIPMCIPv6XGL2MCXGVlanINF4Test	McastIPMCIPv6XGL2MCXGVlanINF4Test		
+	ctc_saimcast.McastIPMCIPv6XGFDBVlanINF5Test	McastIPMCIPv6XGFDBVlanINF5Test		
+	ctc_saimcast.McastIPMCIPv4SGL2MCFDBVlanINF6Test	McastIPMCIPv4SGL2MCFDBVlanINF6Test		
+	ctc_saimcast.McastIPMCIPv6XGTest	McastIPMCIPv6XGTest		
+	ctc_saimcast.McastIPMCIPv6SGTest	McastIPMCIPv6SGTest		
+	ctc_saimcast.McastIPMCIPv4SGAddRemoveMemberTest	McastIPMCIPv4SGAddRemoveMemberTest		
+	ctc_saimcast.McastIPMCIPv4SGUpdateActionTest	McastIPMCIPv4SGUpdateActionTest		
+	ctc_saimcast.McastIPMCIPv4SGUpdateGroupTest	McastIPMCIPv4SGUpdateGroupTest		
+	ctc_saimcast.McastIPMCIPv4SGRPFTest	McastIPMCIPv4SGRPFTest		
+	ctc_saimcast.McastIPMCIPv6SGRPFTest	McastIPMCIPv6SGRPFTest		
+	ctc_saimcast.McastIPMCIPv4SGGetAttrsTest	McastIPMCIPv4SGGetAttrsTest		
+	ctc_saimcast.McastL2MCIPv4XGTest	McastL2MCIPv4XGTest		
+	ctc_saimcast.McastL2MCIPv4SGTest	McastL2MCIPv4SGTest		
+	ctc_saimcast.McastL2MCIPv6XGTest	McastL2MCIPv6XGTest		
+	ctc_saimcast.McastL2MCIPv6SGTest	McastL2MCIPv6SGTest		
+	ctc_saimcast.McastL2MCIPv4SGAddRemoveMemberTest	McastL2MCIPv4SGAddRemoveMemberTest		
+	ctc_saimcast.McastL2MCIPv4XGUpdateGroupTest	McastL2MCIPv4XGUpdateGroupTest		
+	ctc_saimcast.McastL2MCIPv4SGGetAttrsTest	McastL2MCIPv4SGGetAttrsTest		
+	ctc_saimcast.McastMcastFdbTest	McastMcastFdbTest		
+	ctc_saimcast.McastMcastFdbUpdateActionTest	McastMcastFdbUpdateActionTest		
+	ctc_saimcast.McastMcastFdbUpdateGroupTest	McastMcastFdbUpdateGroupTest		
+	ctc_saimcast.McastMcastFdbGetAttrsTest	McastMcastFdbGetAttrsTest		
+QOS	ctc_saiqos.PortRFC2697SrTCMBPSPoicer	PortRFC2697SrTCMBPSPoicer	Centec	50
+	ctc_saiqos.PortRFC2697SrTCMPPSPoicer	PortRFC2697SrTCMPPSPoicer		
+	ctc_saiqos.PortRFC2697SrTCMColorAwarePoicer	PortRFC2697SrTCMColorAwarePoicer		
+	ctc_saiqos.PortRFC2697SrTCMColorDropPoicer	PortRFC2697SrTCMColorDropPoicer		
+	ctc_saiqos.PortRFC4115TrTCMColorBlindPoicer	PortRFC4115TrTCMColorBlindPoicer		
+	ctc_saiqos.PortRFC4115TrTCMColorAwarePoicer	PortRFC4115TrTCMColorAwarePoicer		
+	ctc_saiqos.PortRFC4115TrTCMColorDropPoicer	PortRFC4115TrTCMColorDropPoicer		
+	ctc_saiqos.PortStormCtlFlood	PortStormCtlFlood		
+	ctc_saiqos.PortStormCtlMcast	PortStormCtlMcast		
+	ctc_saiqos.PortStormCtlBcast	PortStormCtlBcast		
+	ctc_saiqos.PortRFC2697SrTCMPPSPoicerResetId	PortRFC2697SrTCMPPSPoicerResetId		
+	ctc_saiqos.SwitchQosMapSetDefaultTCandUpdateDSCP	SwitchQosMapSetDefaultTCandUpdateDSCP		
+	ctc_saiqos.SwitchQosMapTCMaptoQueueandUpdateDSCP	SwitchQosMapTCMaptoQueueandUpdateDSCP		
+	ctc_saiqos.SwitchQosMapDot1pMaptoTCandUpdateDot1p	SwitchQosMapDot1pMaptoTCandUpdateDot1p		
+	ctc_saiqos.SwitchQosMapDot1pMaptoColorandUpdateDot1p	SwitchQosMapDot1pMaptoColorandUpdateDot1p		
+	ctc_saiqos.SwitchQosMapDscpMaptoTCandUpdateDSCP	SwitchQosMapDscpMaptoTCandUpdateDSCP		
+	ctc_saiqos.SwitchQosMapDscpMaptoColorandUpdateDSCP	SwitchQosMapDscpMaptoColorandUpdateDSCP		
+	ctc_saiqos.PortQosMapDot1pMaptoTCandUpdateDot1p	PortQosMapDot1pMaptoTCandUpdateDot1p		
+	ctc_saiqos.PortQosMapDot1pMaptoColorandUpdateDot1p	PortQosMapDot1pMaptoColorandUpdateDot1p		
+	ctc_saiqos.PortQosMapDscpMaptoTCandUpdateDSCP	PortQosMapDscpMaptoTCandUpdateDSCP		
+	ctc_saiqos.PortQosMapDscpMaptoColorandUpdateDSCP	PortQosMapDscpMaptoColorandUpdateDSCP		
+	ctc_saiqos.SetQosMapAttributeTest	SetQosMapAttributeTest		
+	ctc_saiqos.WredCreateWithEnableGreenDrop	WredCreateWithEnableGreenDrop		
+	ctc_saiqos.WredCreateWithEnableYellowDrop	WredCreateWithEnableYellowDrop		
+	ctc_saiqos.WredCreateWithEnableRedDrop	WredCreateWithEnableRedDrop		
+	ctc_saiqos.WredCreateWithEnableAllColorDrop	WredCreateWithEnableAllColorDrop		
+	ctc_saiqos.WredSetWredAttributeTest	WredSetWredAttributeTest		
+	ctc_saiqos.QueueCreateQueueIdWithUcTest	QueueCreateQueueIdWithUcTest		
+	ctc_saiqos.QueueCreateQueueIdWithMcTest	QueueCreateQueueIdWithMcTest		
+	ctc_saiqos.QueueSetQueueAttributeWithWredIdTest	QueueSetQueueAttributeWithWredIdTest		
+	ctc_saiqos.GetQueueListFromPortTest	GetQueueListFromPortTest		
+	ctc_saiqos.PolicerStressTest	PolicerStressTest		
+	ctc_saiqos.QosMapStressTest	QosMapStressTest		
+	ctc_saiqos.QueueSchedulerTypeSPSchedulingTest	QueueSchedulerTypeSPSchedulingTest		
+	ctc_saiqos.QueueSchedulerTypeDWRRSchedulingTest	QueueSchedulerTypeDWRRSchedulingTest		
+	ctc_saiqos.PortSchedulerSchedulingTest	PortSchedulerSchedulingTest		
+	ctc_saiqos.QueueSchedulerUpdateWeightTest	QueueSchedulerUpdateWeightTest		
+	ctc_saiqos.QueueSchedulerUpdateTypeTest	QueueSchedulerUpdateTypeTest		
+	ctc_saiqos.QueueSchedulerGroupBindTest	QueueSchedulerGroupBindTest		
+	ctc_saiqos.QueueSchedulerGroupUpdateTest	QueueSchedulerGroupUpdateTest		
+	ctc_saiqos.PortGetSchedulerGroupListTest	PortGetSchedulerGroupListTest		
+	ctc_saiqos.QueueSchedulerGroupUpdateSchedulerWeightTest	QueueSchedulerGroupUpdateSchedulerWeightTest		
+	ctc_saiqos.PortGetIngressPGListTest	PortGetIngressPGListTest		
+	ctc_saiqos.PortEnableFlowCtlTest	PortEnableFlowCtlTest		
+	ctc_saiqos.BufferProfileCreateTest	BufferProfileCreateTest		
+	ctc_saiqos.PortSetIngressPGBindBufferProfileTest	PortSetIngressPGBindBufferProfileTest		
+	ctc_saiqos.PortSetIngressPGBindBufferProfUpdateTest	PortSetIngressPGBindBufferProfUpdateTest		
+	ctc_saiqos.QueueBindBufferProfileStaticModeTest	QueueBindBufferProfileStaticModeTest		
+	ctc_saiqos.QueueBindBufferProfileDynamicModeTest	QueueBindBufferProfileDynamicModeTest		
+	ctc_saiqos.QueueBindBufferProfileUpdateTest	QueueBindBufferProfileUpdateTest		
+HASH	ctc_saihash.HashCreateTest	HashCreateTest	Centec	5
+	ctc_saihash.HashRemoveTest	HashRemoveTest		
+	ctc_saihash.HashL2LagDefaultTest	HashL2LagDefaultTest		
+	ctc_saihash.HashL2LagSetTest	HashL2LagSetTest		
+	ctc_saihash.HashL3IPv4EcmpHostTest	HashL3IPv4EcmpHostTest		
+HOSTIF	saihostif.ControlPlaneBaseTest	ControlPlaneBaseTest	SAI	12
+	saihostif.NoPolicyTest	NoPolicyTest		
+	saihostif.PolicyTest	PolicyTest		
+	saihostif.ARPTest	ARPTest		
+	saihostif.DHCPTest	DHCPTest		
+	saihostif.LLDPTest	LLDPTest		
+	saihostif.LACPTest	LACPTest		
+	saihostif.SNMPTest	SNMPTest		
+	saihostif.SSHTest	SSHTest		
+	saihostif.IP2METest	IP2METest		
+	saihostif.TTLErrorTest	TTLErrorTest		
+	saihostif.BGPTest	BGPTest		
+	ctc_saihostif.ARPRequestNoPolicyTest	ARPRequestNoPolicyTest	Centec	12
+	ctc_saihostif.ARPResponseNoPolicyTest	ARPResponseNoPolicyTest		
+	ctc_saihostif.BGPV6Test	BGPV6Test		
+	ctc_saihostif.MTUErrorTest	MTUErrorTest		
+	ctc_saihostif.OSPFTest	OSPFTest		
+	ctc_saihostif.DHCPV6Test	DHCPV6Test		
+	ctc_saihostif.VRRPTest	VRRPTest		
+	ctc_saihostif.StressTest	StressTest		
+	ctc_saihostif.HostIfAttributeTest	HostIfAttributeTest		
+	ctc_saihostif.HostIfTableEntryAttributeTest	HostIfTableEntryAttributeTest		
+	ctc_saihostif.HostIfTrapGroupAttributeTest	HostIfTrapGroupAttributeTest		
+	ctc_saihostif.HostIfTrapAttributeTest	HostIfTrapAttributeTest		
+MIRROR	saimirror.spanmonitor	spanmonitor	SAI	8
+	saimirror.erspanmonitor	erspanmonitor		
+	saimirror.erspan_novlan_monitor	erspan_novlan_monitor		
+	saimirror.IngressLocalMirrorTest	IngressLocalMirrorTest		
+	saimirror.IngressRSpanMirrorTest	IngressRSpanMirrorTest		
+	saimirror.IngressERSpanMirrorTest	IngressERSpanMirrorTest		
+	saimirror.EgressLocalMirrorTest	EgressLocalMirrorTest		
+	saimirror.EgressERSpanMirrorTest	EgressERSpanMirrorTest		
+	ctc_saimirror.LocalMirrorCreateTest	LocalMirrorCreateTest	Centec	11
+	ctc_saimirror.LocalMirrorRemoveTest	LocalMirrorRemoveTest		
+	ctc_saimirror.LocalMirrorSetTest	LocalMirrorSetTest		
+	ctc_saimirror.RspanMirrorCreateTest	RspanMirrorCreateTest		
+	ctc_saimirror.RspanMirrorRemoveTest	RspanMirrorRemoveTest		
+	ctc_saimirror.RspanMirrorSetTest	RspanMirrorSetTest		
+	ctc_saimirror.ERspanMirrorCreateTest	ERspanMirrorCreateTest		
+	ctc_saimirror.ERspanMirrorRemoveTest	ERspanMirrorRemoveTest		
+	ctc_saimirror.ERspanMirrorSetTest	ERspanMirrorSetTest		
+	ctc_saimirror.IngressLocalMirrorSetTestPkt	IngressLocalMirrorSetTestPkt		
+	ctc_saimirror.ERspan_novlan_monitor_SetTestPkt	ERspan_novlan_monitor_SetTestPkt		
+UDF	ctc_saiudf.UDF_GROUP_CreateTest	UDF_GROUP_CreateTest	Centec	11
+	ctc_saiudf.UDF_GROUP_RemoveTest	UDF_GROUP_RemoveTest		
+	ctc_saiudf.UDF_GROUP_GetTest	UDF_GROUP_GetTest		
+	ctc_saiudf.UDF_MATCH_CreateTest	UDF_MATCH_CreateTest		
+	ctc_saiudf.UDF_MATCH_RemoveTest	UDF_MATCH_RemoveTest		
+	ctc_saiudf.UDF_MATCH_GetTest	UDF_MATCH_GetTest		
+	ctc_saiudf.UDF_CreateTest	UDF_CreateTest		
+	ctc_saiudf.UDF_RemoveTest	UDF_RemoveTest		
+	ctc_saiudf.UDF_GetTest	UDF_GetTest		
+	ctc_saiudf.UDF_SetTest	UDF_SetTest		
+	ctc_saiudf.UDF_HashL2LagTest	UDF_HashL2LagTest		
+MPLS	ctc_saimpls.Inseg_Entry_CreateTest	Inseg_Entry_CreateTest	Centec	8
+	ctc_saimpls.Inseg_Entry__RemoveTest	Inseg_Entry__RemoveTest		
+	ctc_saimpls.Inseg_Entry_GetTest	Inseg_Entry_GetTest		
+	ctc_saimpls.Inseg_Entry_SetTest	Inseg_Entry_SetTest		
+	ctc_saimpls.Ingress_LSR_TEST	Ingress_LSR_TEST		
+	ctc_saimpls.Transmit_LSR_TEST	Transmit_LSR_TEST		
+	ctc_saimpls.Egress_LSR_TEST	Egress_LSR_TEST		
+	ctc_saimpls.MPLS_PHP_TEST	MPLS_PHP_TEST		
+Sample PKT	ctc_saisamplepacket.SamplepacketCreateTest	SamplepacketCreateTest	Centec	7
+	ctc_saisamplepacket.SamplepacketRemoveTest	SamplepacketRemoveTest		
+	ctc_saisamplepacket.SamplepacketIngressPortTest	SamplepacketIngressPortTest		
+	ctc_saisamplepacket.SamplepacketEgressPortTest	SamplepacketEgressPortTest		
+	ctc_saisamplepacket.SamplepacketReceiveCpuPacketAttributeTest	SamplepacketReceiveCpuPacketAttributeTest		
+	ctc_saisamplepacket.SamplepacketMultiPortTest	SamplepacketMultiPortTest		
+	ctc_saisamplepacket.SamplepacketStressCreateAndRemoveTest	SamplepacketStressCreateAndRemoveTest		
+Switch	ctc_sai_advanced_switch.Get_fdb_cnt	Get_fdb_cnt	Centec	13
+	ctc_sai_advanced_switch.Get_ipv4_route_cnt	Get_ipv4_route_cnt		
+	ctc_sai_advanced_switch.Get_ipv6_route_cnt	Get_ipv6_route_cnt		
+	ctc_sai_advanced_switch.Get_nexthop_cnt	Get_nexthop_cnt		
+	ctc_sai_advanced_switch.Get_ipv4_neighbor_cnt	Get_ipv4_neighbor_cnt		
+	ctc_sai_advanced_switch.Get_ipv6_neighbor_cnt	Get_ipv6_neighbor_cnt		
+	ctc_sai_advanced_switch.Get_nexthop_group_cnt	Get_nexthop_group_cnt		
+	ctc_sai_advanced_switch.Get_nexthop_group_member_cnt	Get_nexthop_group_member_cnt		
+	ctc_sai_advanced_switch.Get_l2mc_cnt	Get_l2mc_cnt		
+	ctc_sai_advanced_switch.Get_ipmc_cnt	Get_ipmc_cnt		
+	ctc_sai_advanced_switch.Fdb_unicast_miss_pkt_action	Fdb_unicast_miss_pkt_action		
+	ctc_sai_advanced_switch.Fdb_multicast_miss_pkt_action	Fdb_multicast_miss_pkt_action		
+	ctc_sai_advanced_switch.Fdb_broadcast_miss_pkt_action	Fdb_broadcast_miss_pkt_action		
+Tunnel	ctc_saitunnel.TunnelCreateTunnelMapEntryTest	TunnelCreateTunnelMapEntryTest	Centec	12
+	ctc_saitunnel.TunnelCreateTunnelMapTest	TunnelCreateTunnelMapTest		
+	ctc_saitunnel.TunnelCreateTunnelTest	TunnelCreateTunnelTest		
+	ctc_saitunnel.TunnelRemoveTunnelTest	TunnelRemoveTunnelTest		
+	ctc_saitunnel.TunnelCreateTunnelTermTableEntryTest	TunnelCreateTunnelTermTableEntryTest		
+	ctc_saitunnel.TunnelCreateIpInIpTest	TunnelCreateIpInIpTest		
+	ctc_saitunnel.TunnelCreateIpInIpTtlTest	TunnelCreateIpInIpTtlTest		
+	ctc_saitunnel.TunnelCreateIpInIpDscpTest	TunnelCreateIpInIpDscpTest		
+	ctc_saitunnel.TunnelCreateIpInIpGreTest	TunnelCreateIpInIpGreTest		
+	ctc_saitunnel.TunnelCreateVxlanVlanMappingTest	TunnelCreateVxlanVlanMappingTest		
+	ctc_saitunnel.TunnelCreateVxlanBridgeMappingTest	TunnelCreateVxlanBridgeMappingTest		
+	ctc_saitunnel.TunnelCreateVxlanDefaultVrfMappingTest	TunnelCreateVxlanDefaultVrfMappingTest		
+			Total	306
